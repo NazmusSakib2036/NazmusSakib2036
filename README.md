@@ -15,10 +15,10 @@ Full Stack Engineer • Software Developer • Former CTO • Technology Builder
 </p>
 
 <p align="center">
-  <a href="https://github.com/ns-sheam">
+  <a href="https://github.com/NazmusSakib2036">
     <img src="https://komarev.com/ghpvc/?username=ns-sheam&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
   </a>
-  <a href="https://github.com/ns-sheam?tab=followers">
+  <a href="https://github.com/NazmusSakib2036?tab=followers">
     <img src="https://img.shields.io/github/followers/ns-sheam?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers" />
   </a>
 </p>
