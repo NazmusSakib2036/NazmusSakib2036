@@ -1,243 +1,186 @@
-<div align="center">
-
-<img src="https://i.ibb.co/cSHVTthd/1773375292375.jpg" alt="Rahin Haque" width="100%" style="border-radius: 12px;" />
-
-<br/><br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00C7B7&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Rahin+Haque+%F0%9F%91%8B;Frontend+React+Developer;JavaScript+Enthusiast+%E2%9A%A1;Building+things+that+matter+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-<br/>
-
-<pre align="center">
-╔══════════════════════════════════════════════════════════╗
-║   📍 Dhaka, Bangladesh   •   Open to Work & Collabs 🤝   ║
-╚══════════════════════════════════════════════════════════╝
-</pre>
-
-<p>
-  <a href="https://www.linkedin.com/in/rahin-haque-web/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/haque.rahin">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  &nbsp;
-  <a href="mailto:haquerahin743@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=rahinhaque&style=for-the-badge&color=00C7B7&label=PROFILE+VIEWS" alt="Profile Views" />
+<p align="center">
+  <img src="./assets/hero.svg" alt="Md. Nazmus Sakib, Full Stack Web Developer and Former CTO" width="100%" />
 </p>
 
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;E-Commerce+%E2%80%A2+ERP+%E2%80%A2+AI+Platforms;Turning+Ideas+Into+Production+Systems" alt="Typing animation" />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://nazmussakibpro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nazmus-sakib-303345241/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:nazmuss024@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/8801313186576"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NazmusSakib2036&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/NazmusSakib2036?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
+</p>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-## `< About Me />`
+## 👨‍💻 About Me
 
-</div>
-
-> I'm a **self-taught frontend developer** from Bangladesh — currently deep in the grind, one project at a time.  
-> I live by one rule: **build it, break it, learn from it, repeat.** 🔁
-
-```js
-const rahin = {
-  location  : "Dhaka, Bangladesh 🇧🇩",
-  email     : "haquerahin743@gmail.com",
-  status    : "📚 Actively Learning & Building",
-  focus     : ["React", "JavaScript", "Frontend Development"],
-  currently : "Sharpening fundamentals + building portfolio projects",
-  goal      : "Land my first dev role → grow into Full-Stack 🌱",
-  openTo    : ["Internships", "Entry-level Roles", "Collaborations 🤝"],
-  funFact   : "I debug better at night ☕ + 🎧",
+```ts
+const sakib = {
+  role: "Full Stack Web Developer",
+  previously: "CTO @ FabTech.IT",
+  location: "Dhaka, Bangladesh",
+  studying: "B.Sc. in CSE, Northern University Bangladesh",
+  community: "Assistant General Secretary, NUB Computer Club",
+  stack: ["React", "Next.js", "Node.js", "Laravel"],
+  availableForProjects: true,
 };
 ```
 
-<br/>
+| 🧑‍💻 Experience | 🚀 Projects | 🤝 Clients |
+| :---: | :---: | :---: |
+| **3+ Years** | **50+ Completed** | **30+ Satisfied** |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-<div align="center">
+## 🚀 What I Build
 
-## `{ Currently Cooking 🍳 }`
+<table>
+  <tr>
+    <td width="33%" valign="top"><h3 align="center">🛒 E-Commerce</h3>Products, inventory, orders, payments and admin dashboards.<br /><br /><code>React</code> <code>Laravel</code> <code>MySQL</code></td>
+    <td width="33%" valign="top"><h3 align="center">📦 ERP &amp; Business</h3>Workflow automation, inventory, reporting and internal tools.<br /><br /><code>React</code> <code>Laravel</code> <code>REST API</code></td>
+    <td width="33%" valign="top"><h3 align="center">🤖 AI Applications</h3>Chatbots, intelligent tools and voice-enabled experiences.<br /><br /><code>Next.js</code> <code>Node.js</code> <code>AI APIs</code></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3 align="center">🎮 Interactive Web</h3>Browser games, utilities and 3D web experiences.<br /><br /><code>JavaScript</code> <code>Three.js</code></td>
+    <td valign="top"><h3 align="center">💻 Developer Tools</h3>Compiler-style apps and web coding environments.<br /><br /><code>React</code> <code>C/C++</code> <code>APIs</code></td>
+    <td valign="top"><h3 align="center">🔐 Secure Integrations</h3>Payment gateways and security-focused development.<br /><br /><code>SSLCommerz</code> <code>UddoktaPay</code></td>
+  </tr>
+</table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-<pre align="center">
-🔥 React Patterns & Hooks   ━━━━━━━━━━━━━━━━━━━━━━━━━  Deepening core skills
-⚡ Performance Optimization  ━━━━━━━━━━━━━━━━━━━━━━━━━  Smarter, faster code
-🖥️  MERN Stack Basics        ━━━━━━━━━━━━━━━━━━━━━━━━━  Road to full-stack
-🎯 Portfolio Projects        ━━━━━━━━━━━━━━━━━━━━━━━━━  Apply everything real
-</pre>
+## 🛠️ Tech Stack
 
-</div>
+**Frontend**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,html,css,threejs" alt="React, Next.js, JavaScript, TypeScript, Tailwind CSS, HTML, CSS, Three.js" />
 
----
+**Backend**
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php" alt="Node.js, Express.js, Laravel, PHP" />
 
-## `[ Tech Arsenal ]`
+**Languages**
 
-### 💻 Primary Language
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python" alt="C, C++, Java, Python" />
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+**Databases**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,dynamodb" alt="MySQL, PostgreSQL, MongoDB, SQLite, DynamoDB" />
 
-### 🎯 Core Skills
+**Cloud, DevOps & Tools**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=fff)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=fff)
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,pycharm" alt="AWS, Docker, Git, GitHub, Linux, VS Code, PyCharm" />
 
-<br/>
+**Also:** REST APIs • CI/CD • Oracle • SSLCommerz • UddoktaPay
 
-### 😌 Comfortable With
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=fff)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=fff)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=fff)
+## 💼 Experience & Leadership
 
-<br/>
+### 🏛️ Assistant General Secretary — NUB Computer Club
+`2026 – Present`
+- Coordinating executive operations, event planning and cross-team workflows
+- Supporting workshops, seminars, hackathons and student community initiatives
 
-### 🧪 Also Know My Way Around
+### 🚀 Chief Technology Officer | Full Stack Developer — FabTech.IT
+`2024 – 2026`
+- Led technology strategy, code reviews and technical decision-making across client projects
+- Architected and delivered e-commerce, ERP and AI-powered production platforms
+- Integrated SSLCommerz and UddoktaPay for production checkout flows
 
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=fff)
-![Jest](https://img.shields.io/badge/Jest-25A162?style=for-the-badge&logo=jest&logoColor=fff)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
+### 💡 Secretary of Web Development — NUB Computer Club
+`2025 – 2026`
+- Built club websites and event portals with React
+- Organized web development workshops and mentored student members
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-### 🛠️ Tools & Platforms
+## 🌟 Featured Projects
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=fff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=fff)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=fff)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=fff)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=000)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=fff)
+| Project | What it is |
+| :--- | :--- |
+| [**NJ Diamonds**](https://njdiamondserpcrm.fabcodelabs.com/) | ERP and CRM system for jewelry businesses |
+| [**Proyash Agro ERP**](https://erp.proyashpetandvetcare.com/) | Supply chain, inventory and finance operations |
+| [**Needify BD**](https://needify.fabcodelabs.com/) | Multi-vendor marketplace |
+| [**Whole Sale Bazar**](http://whole-sale-bazar.com/) | B2B wholesale marketplace |
+| [**Munshiganj College**](https://munshiganjcollege.edu.bd/) | Official academic portal |
+| [**Radia Fashion**](https://radiafashion.com/) | Fashion e-commerce with online checkout |
 
-</div>
+<details>
+<summary><b>📂 More live projects</b></summary>
+<br />
 
-<br/>
+- **E-Commerce:** [Re-Build Computer](https://rebuildbd.com/) • [Trusted Electronic BD](https://trustedelectronicbd.com/) • [Foods Shop BD](https://foodsshopbd.com/) • [Premium Foods BD](http://premiumfoodbd.com/) • [One Care Naturals](https://onecarenaturals.radiafashion.com/) • [Buy and Be](http://buyandbe.com/) • [Alzara](https://alzara.fabcodelabs.com/) • [Rangabari](https://rangabari.com/) • [RS Fashion](https://rsshopbd.com/)
+- **Agriculture & Healthcare:** [Nature Fresh Agro Park](https://naturefreshagropark.com/) • [Proyash Agro Farm](https://proyashagrofarm.com/) • [Proyash Pet & Vet Care](https://proyashpetandvetcare.com/)
+- **UI / Frontend:** [Flutter Init UI](https://flutter-init-two.vercel.app/)
 
----
+</details>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-## `📊 GitHub Stats`
+## 🎓 Education
 
-<br/>
+| Qualification | Institution | Period |
+| :--- | :--- | :---: |
+| **B.Sc. in CSE** | Northern University Bangladesh | 2024 – Present |
+| **HSC, Science** | Bhaluka Chandra Adarsha College | 2021 – 2023 |
+| **SSC, Science** | Gobardari Jordia School and College | 2018 – 2021 |
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rahinhaque&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=00C7B7&icon_color=00C7B7&text_color=c9d1d9" alt="Rahin's GitHub Stats" />
-&nbsp;&nbsp;
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=rahinhaque&theme=tokyonight&hide_border=true&background=0d1117&ring=00C7B7&fire=FF6B6B&currStreakLabel=00C7B7" alt="Rahin's Streak" />
+## 📜 Certifications & Programs
 
-</div>
+- 🔐 Cyber Security Unleashed: Intro to Hacking & Bug Bounty — *Ostad*
+- 🤖 AI Builder: Create Agents & n8n — *Ostad*
+- 🏙️ Impact Dhaka 2026: AI Solutions for Urban Innovation — *Cognisor AI*
+- 🧠 Artificial Intelligence and the Future of Work — *Gen Lab*
+- 🔬 STEM Engagement Program — *Dreams of Bangladesh*
+- ⚡ National Skills Certificate, Electrical Installation & Maintenance (Level-2) — *NSDA*
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
----
+## 🎯 Current Focus
 
-<div align="center">
+- ⚡ Advanced **Next.js and React architecture**
+- 🤖 **AI-powered** web applications and automation
+- 🧊 **3D web experiences** with Three.js
+- 🔐 Application **security and performance**
+- 🧰 **Developer tools** and modern architecture patterns
 
-## `🗣️ Most Used Languages`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-<br/>
+## 📊 3D Contribution Universe
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rahinhaque&theme=tokyonight" alt="Repos Per Language" />
-&nbsp;&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rahinhaque&theme=tokyonight" alt="Most Commit Language" />
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph with stats and top languages" width="100%" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NazmusSakib2036&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahinhaque&theme=tokyonight" alt="Profile Details" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,100:a78bfa&height=3" width="100%" alt="" />
 
-</div>
+## 🤝 Let's Connect
 
-<br/>
+Open to **full stack, SaaS, ERP, e-commerce, AI automation and open source** work. I typically respond within 24 hours.
 
----
+<p align="center">
+  <a href="https://www.facebook.com/Nazmus.Sakib.41240102036/">Facebook</a> •
+  <a href="https://www.instagram.com/nazmussakib2036/">Instagram</a> •
+  <a href="https://x.com/Nazmussakib1432">X</a> •
+  <a href="https://medium.com/@nazmussakib_2036">Medium</a> •
+  <a href="https://dev.to/nazmus_sakib_2036">DEV Community</a>
+</p>
 
-<div align="center">
+<h3 align="center">"Build with purpose. Engineer with precision. Ship with impact."</h3>
 
-## `📈 Contribution Activity`
-
-<br/>
-
-[![Rahin's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rahinhaque&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00C7B7&line=00C7B7&point=FF6B6B)](https://github.com/rahinhaque)
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-## `🧠 Soft Skills`
-
-<br/>
-
-<pre align="center">
-💪  Hardworking        —  I don't quit when it gets hard
-🎯  Decision Making    —  Think first, then build
-🤝  Team Player        —  Open to feedback, always
-🔍  Problem Solver     —  I love a good debugging session (most days)
-</pre>
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-## `📬 Let's Connect!`
-
-<br/>
-
-> I'm a developer **in the learning phase** — eager, consistent, and always building something.  
-> Whether it's an **internship, entry-level role, or just a coffee chat** — reach out anytime!
-
-<br/>
-
-<a href="mailto:haquerahin743@gmail.com">
-  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/rahin-haque-web/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://www.facebook.com/haque.rahin">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
-
-<br/><br/>
-
-<pre align="center">
-╔═══════════════════════════════════════════════╗
-║   Still learning — but loving every step 🚀   ║
-║       Let's build something together!          ║
-╚═══════════════════════════════════════════════╝
-</pre>
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=540&lines=Thanks+for+stopping+by!+%F0%9F%91%8B;One+commit+at+a+time...+%F0%9F%92%BB;Open+to+opportunities+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=100&section=footer" alt="" width="100%" />
+</p>
