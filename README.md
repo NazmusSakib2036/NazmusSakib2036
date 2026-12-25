@@ -52,6 +52,7 @@ Previously served as **Chief Technology Officer (CTO) at FabTech.IT**, where I w
 
 | Position                                  | Organization                  | Period      |
 | ----------------------------------------- | ----------------------------- | ----------- |
+| **Assistant General Secretary**           | **NUB Computer Club (NUBCC)** | 2026 – 2027 |
 | **Former Chief Technology Officer (CTO)** | **FabTech.IT**                | 2024 – 2026 |
 | **Secretary of Web Development**          | **NUB Computer Club (NUBCC)** | 2025 – 2026 |
 
